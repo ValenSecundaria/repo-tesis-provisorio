@@ -1,0 +1,1 @@
+apagarla explícitamente con Ctrl + Shift + P → Colab: Remove Server apenas termines de usarla. (Apagar el colab)
